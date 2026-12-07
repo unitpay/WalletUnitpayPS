@@ -109,6 +109,7 @@ class UnitPay
         ksort($params);
         unset($params['sign']);
         unset($params['signature']);
+        unset($params[PHP_INT_MAX]);
         array_push($params, $this->secretKey);
         if ($method) {
             array_unshift($params, $method);
